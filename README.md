@@ -9,9 +9,11 @@ Now go to bed, my brain is mush
 
 🔭 **Currently working on**
 - A [portfolio](https://reallycoolcoder.netlify.app/) to share my projects
-- Craftloop: Store your crochet/knitting pattern notes and generate them into a PDF that can be uploaded to popular marketplaces like Etsy & Ravelry. Actively in development and will be deployed to production soon. Check out the [frontend](https://github.com/amlane/craftloop) and [backend](https://github.com/amlane/craftloop-api) repositories. 
+- Craftloop: Store your crochet/knitting pattern notes and generate them into a PDF that can be uploaded to popular marketplaces like Etsy & Ravelry. Actively in development and will be deployed to production soon. Check out the [frontend](https://github.com/amlane/craftloop) and [backend](https://github.com/amlane/craftloop-api) repositories.
+- Started experimenting over on [Gitlab](https://gitlab.com/amlane). Find more of my work over there.
 
 🌱 **Currently learning**
+- Cloud Infrastructure/Cluster Management (AWS EKS, GKE, Kubernetes and Docker) 
 - Data Structures & Algorithms
 - Building with various JavaScript libraries/frameworks (React with Vite & SvelteKit)
 - Agentic programming to support my learning and automate workflows
