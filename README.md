@@ -14,9 +14,9 @@ Now go to bed, my brain is mush
 
 🌱 **Currently learning**
 - Cloud Infrastructure/Cluster Management (AWS EKS, GKE, Kubernetes and Docker) 
-- Data Structures & Algorithms
-- Building with various JavaScript libraries/frameworks (React with Vite & SvelteKit)
-- Agentic programming to support my learning and automate workflows
+- Agentic programming & workflow automation (MCP, RAG, AI Evals)
+- Brushing up on Data Structures & Algorithms
+- Building with various JavaScript libraries/frameworks (Currently enjoying SvelteKit)
 - Design systems (and how to build good ones)
 
 👯 **Looking to collaborate on** solving difficult problems that improve people's well-being
