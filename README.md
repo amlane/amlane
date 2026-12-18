@@ -8,9 +8,9 @@ Now go to bed, my brain is mush
 ---
 
 🔭 **Currently working on**
-- A [portfolio](https://reallycoolcoder.netlify.app/) to share my projects
+- Co-founder and solo engineer for a community building app currently in development
 - Craftloop: Store your crochet/knitting pattern notes and generate them into a PDF that can be uploaded to popular marketplaces like Etsy & Ravelry. Actively in development and will be deployed to production soon. Check out the [frontend](https://github.com/amlane/craftloop) and [backend](https://github.com/amlane/craftloop-api) repositories.
-- Started experimenting over on [Gitlab](https://gitlab.com/amlane). Find more of my work over there.
+
 
 🌱 **Currently learning**
 - Cloud Infrastructure/Cluster Management (AWS EKS, GKE, Kubernetes and Docker) 
@@ -22,3 +22,7 @@ Now go to bed, my brain is mush
 👯 **Looking to collaborate on** solving difficult problems that improve people's well-being
 
 📫 **Reach me at** reallycoolcoder@gmail.com
+
+---
+
+[Portfolio](https://reallycoolcoder.netlify.app/) | [LinkedIn](https://www.linkedin.com/in/amanda-lane-dev/) | [Codepen](https://codepen.io/Amanda-Lane-the-lessful) | [Gitlab](https://gitlab.com/amlane) | [Personal Blog](https://reallycoolblog.netlify.app/)
